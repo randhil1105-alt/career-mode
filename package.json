@@ -1,0 +1,18 @@
+{
+  "name": "career-mode",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THSL player career creation system for Discord",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "node scripts/syntax-check.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.29.0"
+  }
+}
