@@ -115,7 +115,12 @@ export function embedField(payload, name) {
 }
 
 export function modalInputIds(modal) {
-  return allComponents(modal)
-    .filter((component) => component.components)
-    .flatMap((component) => component.components.map((input) => input.custom_id));
+  const ids = [];
+  for (const row of modal?.components ?? []) {
+    if (row.custom_id) ids.push(row.custom_id);
+    for (const component of row.components ?? []) {
+      if (component.custom_id) ids.push(component.custom_id);
+    }
+  }
+  return ids;
 }
