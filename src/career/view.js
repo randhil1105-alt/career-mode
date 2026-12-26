@@ -10,8 +10,8 @@ import {
   TextInputBuilder,
   TextInputStyle,
 } from 'discord.js';
-import { FIELD_OPTIONS, STEP_META, currentFieldValue, WIZARD_STEPS, FIELD_STEPS } from './wizard.js';
-import { BOOTS_OPTIONS, FIELD_LABELS, fieldOptionLabel, positionDisplay } from './constants.js';
+import { STEP_META, currentFieldValue, WIZARD_STEPS, FIELD_STEPS } from './wizard.js';
+import { BOOTS_OPTIONS, FIELD_LABELS, FIELD_OPTIONS, fieldOptionLabel, positionDisplay } from './constants.js';
 import { THSL_TEAMS, findTeam } from '../config/thslTeams.js';
 import { averageRating, managerLikingLabel } from './service.js';
 
