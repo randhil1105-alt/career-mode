@@ -419,7 +419,6 @@ test('invalid details are rejected and replacing an existing career requires exp
   const warningCommand = await openCreateModal(handler, 'carol');
   assert.equal(warningCommand.modals.length, 0);
   assert.equal(firstEmbed(warningCommand.replies[0]).title, 'Career Already Exists');
-  assert.match(embedField(warningCommand.replies[0] ?? { embeds: [firstEmbed(warningCommand.replies[0])] }, '__never__') ?? '', /^$/);
 
   const cancelButton = allComponents(warningCommand.replies[0]).find(
     (component) => component.custom_id === 'career:cancel-prompt',
