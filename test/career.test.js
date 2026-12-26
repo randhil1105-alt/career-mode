@@ -194,7 +194,7 @@ test('/career create walks every interactive menu and /career profile shows the 
 
   const profile = firstEmbed(created);
   assert.equal(profile.title, 'Alex Morgan • #9');
-  assert.match(embedField(created, 'Team'), /Northbridge United \(NBU\)/);
+  assert.match(embedField(created, 'Team'), /Northbridge United\*\* \(NBU\)/);
   assert.match(embedField(created, 'Team'), /Elena Vasquez/);
   assert.equal(embedField(created, 'Position'), '**CM — Central Midfield**');
   assert.equal(embedField(created, 'OVR'), '**67**', 'CM base OVR 65 + deterministic roll 2');
